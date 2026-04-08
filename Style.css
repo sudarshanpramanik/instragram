@@ -1,0 +1,239 @@
+*{
+    margin: 0;
+}
+
+.mainbox{
+    display: flex;
+}
+
+.box_one{
+    background-image: url("Assest/box_1 bg.png");
+    background-size: cover;
+    background-position: center;
+    width: 58%;
+    height: 92vh;
+    border-right: 3px solid ;
+    border-top: 1px solid #494d53;
+    border-color: #494d53;
+}
+
+
+.mainboxtwo {
+    background-color: #1f1f22;
+    width: 42%;
+    height: 92vh;
+    color: aliceblue;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;   
+}
+.Loging{
+    padding-top: 16vh;
+    padding-left: 5vh;
+    letter-spacing: 2px;
+    font-weight: bolder;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.container {
+    width: 350px;
+    padding: 30px;
+    background-color: #1f1f22;
+    border-radius: 12px;
+    text-align: center;
+}
+
+
+.container h2 {
+    color: white;
+    margin-bottom: 20px;
+}
+
+.input {
+    width: 100%;   /* was 130% ❌ */
+    padding: 14px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    background: transparent;
+    border: 1px solid #50545b;
+    font-size: medium;
+}
+.input:hover{
+    border: 1px solid white;
+}
+.login-btn {
+    width: 110%;             
+    padding: 12px;           
+    background-color: #133b6e;
+    border-radius: 10px;
+    border: none;
+    color: #747576;            
+    cursor: pointer;
+    transition: 0.3s;
+}
+.forgot{
+    color: aliceblue;
+    margin-top: 2vh;
+    border-radius: 10px;
+    width: 370px;
+    padding: 8px;
+    margin-right: 1vh;
+    cursor: pointer;
+}
+
+.forgot:hover{
+    background-color: #363639;
+}
+
+input:-webkit-autofill {
+    -webkit-box-shadow: 0 0 0 1000px #1f1f22 inset !important;
+    -webkit-text-fill-color: white !important;
+    border: 1px solid #50545b;
+}
+
+.login-btn {
+    width: 110%;
+    padding: 12px;
+    background-color: #133b6e; /* default (disabled look) */
+    border-radius: 10px;
+    border: none;
+    color: #747576;
+    cursor: not-allowed;
+    transition: 0.3s;
+}
+
+/* ACTIVE STATE */
+.login-btn.active {
+    background-color: #0064e0;
+    color: white;
+    cursor: pointer;
+}
+.divider {
+    margin: 25px 0;
+    color: #a8a8a8;
+    font-size: 14px;
+    position: relative;
+}
+.input {
+    color: white;   
+}
+.divider::before,
+.divider::after {
+    content: "";
+    height: 1px;
+    width: 40%;
+    background: #3a3a3a;
+    position: absolute;
+    top: 50%;
+}
+
+.divider::before {
+    left: 0;
+}
+
+.divider::after {
+    right: 0;
+}
+
+.divider span {
+    background: #1f1f22;
+    padding: 0 10px;
+}
+.forgot p {
+    margin-top: 10px;
+    padding-bottom: 10px;
+    color: #b3b3b3;
+    font-size: medium;
+    font-size: 14px;
+    cursor: pointer;
+    opacity: 1;
+}
+
+
+.fb-btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    border-radius: 25px;
+    background: transparent;
+    border: 1px solid #3a3a3a;
+    color: #0095f6;
+    font-weight: bold;
+    cursor: pointer;
+}
+.fb-btn:hover{
+      background-color: #363639;
+}
+
+
+.create-btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 12px;
+    border-radius: 25px;
+    background: transparent;
+    border: 1px solid #0095f6;
+    color: #0095f6;
+    font-weight: bold;
+    cursor: pointer;
+}
+.create-btn:hover{
+    background-color: #363639;
+}
+
+/* Meta Text */
+.meta {
+    margin-top: 25px;
+    font-size: 13px;
+    color: #8e8e8e;
+}
+.input::placeholder {
+    color: #9fa4ab;   
+    opacity: 1;       
+}
+
+.footer {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background-color: #000;
+    padding: 20px 40px;
+    border-top: 1px solid #2a2a2a;
+}
+
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #8e8e8e;
+    font-size: 13px;
+}
+
+.footer-links a:hover {
+    color: #fff;
+}
+
+
+.footer-bottom {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    color: #8e8e8e;
+    font-size: 13px;
+}
+
+
+.footer-bottom select {
+    background: transparent;
+    border: none;
+    color: #8e8e8e;
+    cursor: pointer;
+}
